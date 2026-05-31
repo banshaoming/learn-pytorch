@@ -24,3 +24,6 @@ env/
 # Misc
 .DS_Store
 *.log
+
+# Data
+/data
